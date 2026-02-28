@@ -1,0 +1,135 @@
+/* ===== Modern Font ===== */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg,#667eea,#764ba2);
+    min-height:100vh;
+    padding:40px;
+    transition:0.3s;
+}
+
+h1{
+    text-align:center;
+    color:white;
+    margin-bottom:30px;
+    font-weight:600;
+}
+
+/* ===== Controls Panel ===== */
+.controls{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:15px;
+    margin-bottom:30px;
+}
+
+select,input,button{
+    padding:10px 15px;
+    border-radius:8px;
+    border:none;
+    outline:none;
+    font-size:14px;
+    transition:0.3s;
+}
+
+/* Inputs */
+input{
+    width:200px;
+}
+
+/* Buttons */
+button{
+    background:#ffffff;
+    cursor:pointer;
+    font-weight:500;
+}
+
+button:hover{
+    transform:translateY(-2px);
+    box-shadow:0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* ===== Question Cards ===== */
+.question-box{
+    background:rgba(255,255,255,0.15);
+    backdrop-filter:blur(10px);
+    border-radius:15px;
+    padding:20px;
+    margin-bottom:20px;
+    color:white;
+    box-shadow:0 8px 32px rgba(0,0,0,0.2);
+    transition:0.3s;
+}
+
+.question-box:hover{
+    transform:scale(1.02);
+}
+
+.question-box h3{
+    margin-bottom:10px;
+    font-size:16px;
+}
+
+.question-box p{
+    margin:5px 0;
+    font-size:14px;
+}
+
+/* Correct Answer */
+.correct{
+    color:#00ffae;
+    font-weight:600;
+}
+
+/* ===== Dark Mode ===== */
+.dark{
+    background:#121212;
+}
+
+.dark .question-box{
+    background:#1f1f1f;
+}
+
+.dark h1{
+    color:#f1f1f1;
+}
+
+/* ===== Mobile Responsive ===== */
+@media (max-width: 768px){
+
+    body{
+        padding:15px;
+    }
+
+    header{
+        flex-direction:column;
+        gap:15px;
+        text-align:center;
+    }
+
+    .controls{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    select,input{
+        width:100%;
+        max-width:300px;
+    }
+
+    .question-box{
+        padding:15px;
+    }
+
+    h1{
+        font-size:20px;
+    }
+}
